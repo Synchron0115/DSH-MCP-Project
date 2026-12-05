@@ -1,6 +1,6 @@
 # DSH-MCP Project
 
-两个面向 [DeepSeek Harness](../../) 的本地 MCP 桥接插件，以及它们所包装的上游服务端源码快照：
+两个面向 DeepSeek Harness 的本地 MCP 桥接插件，以及它们所包装的上游服务端源码快照：
 
 | 插件 | 作用 | 上游 |
 | --- | --- | --- |
