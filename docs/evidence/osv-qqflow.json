@@ -1,0 +1,149 @@
+{
+  "queried": 315,
+  "hits": [
+    {
+      "pkg": {
+        "name": "chrono",
+        "version": "0.4.45"
+      },
+      "vulns": [
+        {
+          "id": "RUSTSEC-2026-0543",
+          "modified": "2026-11-17T10:15:02.344223Z"
+        }
+      ]
+    },
+    {
+      "pkg": {
+        "name": "libsqlite3-sys",
+        "version": "0.37.0"
+      },
+      "vulns": [
+        {
+          "id": "RUSTSEC-2026-0459",
+          "modified": "2026-11-17T13:41:05.770775Z"
+        }
+      ]
+    },
+    {
+      "pkg": {
+        "name": "rmcp",
+        "version": "3.5.0"
+      },
+      "vulns": [
+        {
+          "id": "RUSTSEC-2026-0457",
+          "modified": "2026-11-09T10:00:02.336894Z"
+        },
+        {
+          "id": "RUSTSEC-2026-0461",
+          "modified": "2026-11-09T10:15:02.429230Z"
+        },
+        {
+          "id": "RUSTSEC-2026-0462",
+          "modified": "2026-11-09T10:30:02.590803Z"
+        }
+      ]
+    },
+    {
+      "pkg": {
+        "name": "rustix",
+        "version": "1.1.4"
+      },
+      "vulns": [
+        {
+          "id": "RUSTSEC-2026-0486",
+          "modified": "2026-11-11T08:45:02.466292Z"
+        }
+      ]
+    },
+    {
+      "pkg": {
+        "name": "rustls",
+        "version": "0.23.45"
+      },
+      "vulns": [
+        {
+          "id": "GHSA-c8m5-c952-6cm4",
+          "modified": "2026-11-08T10:55:36.514447Z"
+        },
+        {
+          "id": "GHSA-h2v8-394m-p7vv",
+          "modified": "2026-11-08T10:55:59.261359Z"
+        },
+        {
+          "id": "GHSA-vp88-798v-h67f",
+          "modified": "2026-11-08T10:55:39.094187Z"
+        },
+        {
+          "id": "GHSA-w44r-93j7-qv28",
+          "modified": "2026-11-08T10:55:46.312019Z"
+        },
+        {
+          "id": "RUSTSEC-2026-0346",
+          "modified": "2026-11-09T09:21:20Z"
+        },
+        {
+          "id": "RUSTSEC-2026-0347",
+          "modified": "2026-11-09T09:21:20Z"
+        },
+        {
+          "id": "RUSTSEC-2026-0348",
+          "modified": "2026-11-09T09:21:20Z"
+        },
+        {
+          "id": "RUSTSEC-2026-0349",
+          "modified": "2026-11-09T09:21:20Z"
+        }
+      ]
+    },
+    {
+      "pkg": {
+        "name": "rustls-webpki",
+        "version": "0.103.15"
+      },
+      "vulns": [
+        {
+          "id": "RUSTSEC-2026-0382",
+          "modified": "2026-10-29T10:55:54.096394Z"
+        }
+      ]
+    },
+    {
+      "pkg": {
+        "name": "tokio",
+        "version": "1.53.1"
+      },
+      "vulns": [
+        {
+          "id": "RUSTSEC-2026-0386",
+          "modified": "2026-10-23T14:45:03.847864Z"
+        }
+      ]
+    },
+    {
+      "pkg": {
+        "name": "url",
+        "version": "2.5.8"
+      },
+      "vulns": [
+        {
+          "id": "RUSTSEC-2026-0592",
+          "modified": "2026-11-22T10:00:02.260974Z"
+        }
+      ]
+    },
+    {
+      "pkg": {
+        "name": "webpki-root-certs",
+        "version": "1.0.9"
+      },
+      "vulns": [
+        {
+          "id": "RUSTSEC-2026-0383",
+          "modified": "2026-10-29T10:55:54.096394Z"
+        }
+      ]
+    }
+  ]
+}

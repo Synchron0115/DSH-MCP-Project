@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Anytype knowledge base",
+    "description": "Connects the encrypted Anytype knowledge base through its local API so the agent can search spaces, objects, properties, and types.",
+    "detail": "docs/DETAIL.md"
+  }
+}

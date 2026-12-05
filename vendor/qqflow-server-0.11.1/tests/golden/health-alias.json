@@ -1,0 +1,13 @@
+{
+  "body": {
+    "account": "ready",
+    "status": "ok",
+    "version": "0.11.1"
+  },
+  "keys": [
+    "account",
+    "status",
+    "version"
+  ],
+  "status": 200
+}

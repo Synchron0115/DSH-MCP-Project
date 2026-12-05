@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "QQ chat history",
+    "description": "Read-only access to local QQ NT chat records through qqflow-server: sessions, messages, contacts, group members, and keyword search.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+target/
+tmp/
+cargo-home/
+home/
+*.log
+*.db
+*.db-wal
+*.db-shm
+.qqflow-account.json
+.qqflow-phone-account.json

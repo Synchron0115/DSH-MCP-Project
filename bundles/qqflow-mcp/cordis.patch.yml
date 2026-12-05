@@ -1,0 +1,24 @@
+- insert:
+    - id: qqflow-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: qqflow
+        transport: stdio
+        command: 'powershell.exe'
+        args:
+          - '-NoProfile'
+          - '-ExecutionPolicy'
+          - 'Bypass'
+          - '-File'
+          - '{{WORKSPACE}}/bundles/qqflow-mcp/launcher.ps1'
+          - '-Source'
+          - 'desktop'
+        cwd: '{{WORKSPACE}}'
+        startupTimeoutMs: 60000
+        toolCallTimeoutMs: 120000
+        failOnStartupError: false
+        reconnect:
+          enabled: true
+          initialDelayMs: 1000
+          maxDelayMs: 30000
+          maxAttempts: 100

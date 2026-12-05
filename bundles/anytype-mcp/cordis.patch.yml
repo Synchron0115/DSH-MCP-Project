@@ -1,0 +1,19 @@
+- insert:
+    - id: anytype-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: anytype
+        transport: stdio
+        command: '{{NODE}}'
+        args:
+          - '--env-file={{DSH_HOME}}/anytype/mcp.env'
+          - '{{WORKSPACE}}/vendor/anytype-mcp-2.0.3/bin/cli.mjs'
+        cwd: '{{WORKSPACE}}'
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 120000
+        failOnStartupError: false
+        reconnect:
+          enabled: true
+          initialDelayMs: 500
+          maxDelayMs: 30000
+          maxAttempts: 100

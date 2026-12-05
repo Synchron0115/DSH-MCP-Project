@@ -1,0 +1,20 @@
+{
+  "body": {
+    "accounts": [
+      {
+        "message_count": 2,
+        "qq": "10001",
+        "state": "ready"
+      }
+    ],
+    "success": true
+  },
+  "keys": [
+    "accounts",
+    "message_count",
+    "qq",
+    "state",
+    "success"
+  ],
+  "status": 200
+}

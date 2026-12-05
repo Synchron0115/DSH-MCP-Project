@@ -1,0 +1,43 @@
+# Rust build artifacts
+/target
+/dist
+
+# Build logs
+*.log
+
+# Local data (keys/token created at runtime)
+# all_keys.json is the map shape the real-db tests accept; ignored so a copy
+# dropped in the repo root can never be committed.
+keys.json
+all_keys.json
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+
+# OS noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local overrides
+*.local
+.env
+
+# Config files
+qqflow-server.json
+
+# Editor/tool leftovers
+*.bak
+*.json.tmp
+
+# 契约仓库的检出目标（内容由 conformance.pin 决定，不入库）
+conformance/
+conformance-suite/
+conformance-nails/
+
+# Python SDK 本地虚拟环境（测试用，不入库）
+clients/python/.venv/
+__pycache__/
+*.pyc

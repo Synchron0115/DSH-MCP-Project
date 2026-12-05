@@ -1,0 +1,514 @@
+[
+  {
+    "id": "RUSTSEC-2026-0543",
+    "summary": "chrono is unmaintained",
+    "affected": [
+      {
+        "events": [
+          {
+            "introduced": "0.0.0-0"
+          }
+        ]
+      }
+    ],
+    "published": "2026-09-14T12:00:00Z",
+    "modified": "2026-11-17T10:15:02.344223779Z"
+  },
+  {
+    "id": "RUSTSEC-2026-0459",
+    "summary": "`libsqlite3-sys` via C SQLite CVE-2026-119375",
+    "severity": [
+      {
+        "type": "CVSS_V4",
+        "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"
+      }
+    ],
+    "affected": [
+      {
+        "events": [
+          {
+            "introduced": "0.6.0"
+          },
+          {
+            "fixed": "0.39.0"
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "BIT-sqlite-2026-119375",
+      "CVE-2026-119375",
+      "GHSA-72w2-rjgg-q729",
+      "RUSTSEC-2026-0502"
+    ],
+    "published": "2026-10-30T12:00:00Z",
+    "modified": "2026-11-17T13:41:05.770775012Z"
+  },
+  {
+    "id": "RUSTSEC-2026-0457",
+    "summary": "OAuth client SSRF filter checks host strings, not resolved addresses",
+    "affected": [
+      {
+        "events": [
+          {
+            "introduced": "2.0.0"
+          },
+          {
+            "fixed": "3.7.0"
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "GHSA-5p52-q7pq-9fq2"
+    ],
+    "published": "2026-10-22T12:00:00Z",
+    "modified": "2026-11-09T10:00:02.336894229Z"
+  },
+  {
+    "id": "RUSTSEC-2026-0461",
+    "summary": "Unbounded tool schema cache in Streamable HTTP server transport",
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+      }
+    ],
+    "affected": [
+      {
+        "events": [
+          {
+            "introduced": "3.0.0"
+          },
+          {
+            "fixed": "3.6.0"
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "GHSA-4432-vg92-fqh6"
+    ],
+    "published": "2026-10-20T12:00:00Z",
+    "modified": "2026-11-09T10:15:02.429230862Z"
+  },
+  {
+    "id": "RUSTSEC-2026-0462",
+    "summary": "Unbounded response body buffering in Streamable HTTP clients",
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+      }
+    ],
+    "affected": [
+      {
+        "events": [
+          {
+            "introduced": "0.2.0"
+          },
+          {
+            "fixed": "3.9.0"
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "GHSA-c9f9-cp8h-jcj5"
+    ],
+    "published": "2026-11-05T12:00:00Z",
+    "modified": "2026-11-09T10:30:02.590803911Z"
+  },
+  {
+    "id": "RUSTSEC-2026-0486",
+    "summary": "xattr functions mark unwritten bytes as initialized when given a zero-length buffer",
+    "affected": [
+      {
+        "events": [
+          {
+            "introduced": "1.0.0"
+          },
+          {
+            "fixed": "1.1.6"
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "GHSA-jh2m-fhpj-3vr7"
+    ],
+    "published": "2026-10-27T12:00:00Z",
+    "modified": "2026-11-11T08:45:02.466292839Z"
+  },
+  {
+    "id": "GHSA-c8m5-c952-6cm4",
+    "summary": "Rustls: Session Debug formatting exposes TLS master secrets and resumption PSKs",
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:L/AC:H/PR:H/UI:R/S:U/C:H/I:N/A:N"
+      }
+    ],
+    "affected": [
+      {
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "0.23.46"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "introduced": "0.24.0-dev.1"
+          },
+          {
+            "fixed": "0.24.0-dev.2"
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "CVE-2026-123609",
+      "RUSTSEC-2026-0346"
+    ],
+    "published": "2026-10-27T16:08:47Z",
+    "modified": "2026-11-08T10:55:36.514447652Z"
+  },
+  {
+    "id": "GHSA-h2v8-394m-p7vv",
+    "summary": "Rustls: Brotli certificate decompression can allocate an attacker-controlled amount of memory up to 1 GiB before authentication.",
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L"
+      }
+    ],
+    "affected": [
+      {
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "0.23.46"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "introduced": "0.24.0-dev.1"
+          },
+          {
+            "fixed": "0.24.0-dev.2"
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "CVE-2026-123610",
+      "RUSTSEC-2026-0348"
+    ],
+    "published": "2026-10-27T16:08:36Z",
+    "modified": "2026-11-08T10:55:59.261359726Z"
+  },
+  {
+    "id": "GHSA-vp88-798v-h67f",
+    "summary": "rustls: ECH rejection can expose buffered application data to authenticated outer server before `ech_required` alert",
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N"
+      }
+    ],
+    "affected": [
+      {
+        "events": [
+          {
+            "introduced": "0.23.44"
+          },
+          {
+            "fixed": "0.23.46"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "introduced": "0.24.0-dev.1"
+          },
+          {
+            "fixed": "0.24.0-dev.2"
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "CVE-2026-123612",
+      "RUSTSEC-2026-0347"
+    ],
+    "published": "2026-10-27T16:08:59Z",
+    "modified": "2026-11-08T10:55:39.094187294Z"
+  },
+  {
+    "id": "GHSA-w44r-93j7-qv28",
+    "summary": "rustls: An unauthenticated ServerHello poisons the per-name key-exchange record, so later ClientHellos carry only a classical X25519 share",
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+      }
+    ],
+    "affected": [
+      {
+        "events": [
+          {
+            "introduced": "0"
+          },
+          {
+            "fixed": "0.23.46"
+          }
+        ]
+      },
+      {
+        "events": [
+          {
+            "introduced": "0.24.0-dev.1"
+          },
+          {
+            "fixed": "0.24.0-dev.2"
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "CVE-2026-123611",
+      "RUSTSEC-2026-0349"
+    ],
+    "published": "2026-10-27T16:08:54Z",
+    "modified": "2026-11-08T10:55:46.312019109Z"
+  },
+  {
+    "id": "RUSTSEC-2026-0346",
+    "summary": "`Debug` impls for client session values expose TLS secrets",
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:L/AC:H/PR:H/UI:R/S:U/C:H/I:N/A:N"
+      }
+    ],
+    "affected": [
+      {
+        "events": [
+          {
+            "introduced": "0.21.0"
+          },
+          {
+            "fixed": "0.23.46"
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "CVE-2026-123609",
+      "GHSA-c8m5-c952-6cm4"
+    ],
+    "published": "2026-10-14T12:00:00Z",
+    "modified": "2026-11-09T09:21:20Z"
+  },
+  {
+    "id": "RUSTSEC-2026-0347",
+    "summary": "Buffered application data sent to outer server after ECH rejection",
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N"
+      }
+    ],
+    "affected": [
+      {
+        "events": [
+          {
+            "introduced": "0.23.44"
+          },
+          {
+            "fixed": "0.23.46"
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "CVE-2026-123612",
+      "GHSA-vp88-798v-h67f"
+    ],
+    "published": "2026-10-14T12:00:00Z",
+    "modified": "2026-11-09T09:21:20Z"
+  },
+  {
+    "id": "RUSTSEC-2026-0348",
+    "summary": "Brotli certificate decompression can allocate up to 1 GiB before authentication",
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L"
+      }
+    ],
+    "affected": [
+      {
+        "events": [
+          {
+            "introduced": "0.23.9"
+          },
+          {
+            "fixed": "0.23.46"
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "CVE-2026-123610",
+      "GHSA-h2v8-394m-p7vv"
+    ],
+    "published": "2026-10-14T12:00:00Z",
+    "modified": "2026-11-09T09:21:20Z"
+  },
+  {
+    "id": "RUSTSEC-2026-0349",
+    "summary": "Unauthenticated ServerHello can downgrade later connections to classical key exchange",
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N"
+      }
+    ],
+    "affected": [
+      {
+        "events": [
+          {
+            "introduced": "0.0.0-0"
+          },
+          {
+            "fixed": "0.23.46"
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "CVE-2026-123611",
+      "GHSA-w44r-93j7-qv28"
+    ],
+    "published": "2026-10-14T12:00:00Z",
+    "modified": "2026-11-09T09:21:20Z"
+  },
+  {
+    "id": "RUSTSEC-2026-0382",
+    "summary": "Certificate verification may accept distrusted intermediates",
+    "affected": [
+      {
+        "events": [
+          {
+            "introduced": "0.0.0-0"
+          },
+          {
+            "fixed": "0.103.16"
+          },
+          {
+            "introduced": "0.104.0-alpha.1"
+          },
+          {
+            "fixed": "0.104.0-alpha.8"
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "BIT-golang-2026-111943",
+      "CVE-2026-111943",
+      "GO-2026-6809",
+      "RUSTSEC-2026-0381",
+      "RUSTSEC-2026-0383"
+    ],
+    "published": "2026-10-20T12:00:00Z",
+    "modified": "2026-10-29T10:55:54.096394276Z"
+  },
+  {
+    "id": "RUSTSEC-2026-0386",
+    "summary": "`AsyncFd::new` and related constructors violate I/O safety",
+    "affected": [
+      {
+        "events": [
+          {
+            "introduced": "0.3.2"
+          },
+          {
+            "fixed": "1.51.6"
+          },
+          {
+            "introduced": "1.52.0"
+          },
+          {
+            "fixed": "1.53.3"
+          }
+        ]
+      }
+    ],
+    "published": "2026-10-13T12:00:00Z",
+    "modified": "2026-10-23T14:45:03.847864944Z"
+  },
+  {
+    "id": "RUSTSEC-2026-0592",
+    "summary": "Stack overflow in `Url::origin()` on nested `blob:` URLs",
+    "affected": [
+      {
+        "events": [
+          {
+            "introduced": "0.0.0-0"
+          },
+          {
+            "fixed": "2.5.9"
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "GHSA-hrj5-67jp-wqp9"
+    ],
+    "published": "2026-11-20T12:00:00Z",
+    "modified": "2026-11-22T10:00:02.260974192Z"
+  },
+  {
+    "id": "RUSTSEC-2026-0383",
+    "summary": "Bundled root certificates allow trust in distrusted emSign intermediates",
+    "affected": [
+      {
+        "events": [
+          {
+            "introduced": "0.0.0-0"
+          },
+          {
+            "fixed": "0.26.11"
+          },
+          {
+            "introduced": "0.26.12-0"
+          },
+          {
+            "fixed": "1.0.10"
+          }
+        ]
+      }
+    ],
+    "aliases": [
+      "BIT-golang-2026-111943",
+      "CVE-2026-111943",
+      "GO-2026-6809",
+      "RUSTSEC-2026-0381",
+      "RUSTSEC-2026-0382"
+    ],
+    "published": "2026-10-19T12:00:00Z",
+    "modified": "2026-10-29T10:55:54.096394276Z"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "name": "@local/qqflow-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "qqflow-server MCP bridge for local QQ NT chat records",
+  "type": "module",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["cordis.patch.yml", "launcher.ps1", "locale/*.json", "docs", "icon.svg"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

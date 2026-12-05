@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-05",
+  "tool": "qqflow-server",
+  "version": "0.11.1",
+  "source": {
+    "repo": "https://github.com/ren-yc/qqflow-server",
+    "tag": "v0.11.1",
+    "commit": "see GitHub tag; source tarball pinned by SHA256",
+    "tarball_sha256": "f84b5dfcd01a6c516c5f8ea8f2ded51757b90fd31e67c4289876fa7d39dc54c5",
+    "cargo_lock_sha256": "620572c0f3312cb17762969b4a7be6e46c7e87b9924268ad8571948e163edca5",
+    "license": "MIT"
+  },
+  "build": {
+    "profile": "release",
+    "rustc": "1.99.1 (stable; upstream rust-toolchain pins 1.97.1, unavailable because static.rust-lang.org was unreachable)",
+    "binary": "vendor/qqflow-server-0.11.1/target/release/qqflow-server.exe",
+    "binary_sha256": "2fc1a294746ba18ba6607cc08370a2783e9d11c14c4e5d1cab924ae487ae95ef",
+    "binary_bytes": 21107200,
+    "harness_example_added": "examples/make_fake_db.rs (synthetic SQLCipher fixture, testing feature)",
+    "crates_mirror": "rsproxy.cn sparse mirror; Cargo.lock checksums still verified",
+    "path_workaround": "CARGO_HOME/TMP/HOME moved to ASCII workspace paths to avoid non-ASCII user profile path breakage in vendored OpenSSL/aws-lc-sys builds",
+    "example_binary_sha256": "b9e86b85f7dd1680f416682364ae6e057e6b6c1d7eda35e5fc728f455ee10475",
+    "rebuilt_after_cleanup": true
+  },
+  "service": {
+    "bind": "127.0.0.1:5032",
+    "data_dir": "%LOCALAPPDATA%\\qqflow-server",
+    "token_store": "Windows Credential Manager (token length 64, never printed in evidence)",
+    "account": "synthetic fixture only (qq=335663881, SQLCipher key=0123456789abcdef), 56 messages, state=ready"
+  },
+  "mcp": {
+    "protocol": "2025-06-18",
+    "serverInfo": {
+      "name": "qqflow-server",
+      "version": "0.11.1"
+    },
+    "tools": [
+      "get_contacts",
+      "get_media",
+      "get_messages",
+      "get_messages_raw",
+      "group_members",
+      "list_sessions",
+      "search_messages",
+      "sync_now"
+    ],
+    "schemaBytes": 4684,
+    "verifiedCalls": {
+      "list_sessions": "count=11",
+      "get_messages": "count=3 (talker 10001, limit 3)",
+      "group_members": "count=4 (chatroom 10001)"
+    },
+    "launcher_auto_start": "stopped server -> launcher started it, port false->true; tool call returned expected HTTP 503 until account registration",
+    "launcher_keyring": "MCP spawned through launcher with no QQFLOW_TOKEN in env; token read from Windows Credential Manager"
+  },
+  "dsh": {
+    "bundle": "@local/qqflow-mcp@1.0.0",
+    "install_result_initial": "restart-required (package-moved) on 2026-12-05 00:13",
+    "after_restart": "active: include:qqflow-mcp row present; 8 mcp__qqflow__* tools registered",
+    "live_tool_calls": {
+      "list_sessions": "count=5 (limit 5, truncated) via DSH tool",
+      "get_messages": "count=2 (talker 10001) via DSH tool"
+    },
+    "server_started_by": "DSH launcher.ps1 (port 5032, pid 1944) after binary rebuild"
+  },
+  "osv": {
+    "source": "api.osv.dev querybatch over Cargo.lock (315 packages)",
+    "vulnerable_packages": 9,
+    "advisories": 18,
+    "packages": [
+      "chrono",
+      "libsqlite3-sys",
+      "rmcp",
+      "rustix",
+      "rustls",
+      "rustls-webpki",
+      "tokio",
+      "url",
+      "webpki-root-certs"
+    ]
+  },
+  "final_state": {
+    "binary": "vendor/qqflow-server-0.11.1/target/release/qqflow-server.exe",
+    "synthetic_account": "deregistered; synthetic fixture retained under artifacts/fake-qq; real account registered instead",
+    "server": "running, started by DSH launcher; 127.0.0.1:5032",
+    "dsh_tools": "8 mcp__qqflow__* tools registered; list_sessions returns real sessions",
+    "token_location": "Windows Credential Manager (qqflow-server/http-api-token); not present in workspace files"
+  },
+  "real_account": {
+    "registered": true,
+    "messages_indexed": 178847,
+    "state": "ready",
+    "account_config": "%USERPROFILE%\\.qqflow-account.json (ACL: current user only; key not recorded here)",
+    "dsh_tool_call": "mcp__qqflow__list_sessions limit=10 returned 10 real sessions (names omitted)",
+    "key_extraction": "QQBackup/qq-win-db-key windows script, user-authorized; QQ was closed and relaunched under debugger; actual loaded wrapper.node was 9.9.33-51552 (the 9.9.37 directory was not the loaded one), local fallback patch applied; key captured to an ACL-protected log, then written to account config and the log deleted"
+  }
+}

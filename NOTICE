@@ -1,0 +1,34 @@
+DSH-MCP Project
+===============
+
+This project redistributes and adapts two upstream MIT-licensed projects.
+Their original copyright notices and license texts are retained in the
+vendor directories; this NOTICE records provenance and modifications.
+
+1. anyproto/anytype-mcp
+   - Version: v2.0.3
+   - Commit: 6317c4cd8cf6bb7d76e1bc2a2a98fba59506fb20
+   - Upstream: https://github.com/anyproto/anytype-mcp
+   - License: MIT, Copyright (c) 2023 Any Association
+   - License text: vendor/anytype-mcp-2.0.3/LICENSE.md
+   - Modifications: none to the upstream source; this repository only
+     packages a locally built bin/cli.mjs and DSH plugin glue.
+
+2. ren-yc/qqflow-server
+   - Version: v0.11.1
+   - Upstream: https://github.com/ren-yc/qqflow-server
+   - License: MIT, Copyright (c) 2026 ren-yc
+   - License text: vendor/qqflow-server-0.11.1/LICENSE
+   - Modifications (2026-12-05):
+     * src/keystore/mod.rs accepts a 32-character hex key in addition to the
+       original 16-byte printable ASCII key, so Android QQ NTQQ snapshots can
+       be registered.
+     * src/db/decrypt.rs key-recovery hint mentions both key shapes.
+     * docs/qqflow-server-api.md and docs/quickstart.md document both shapes.
+     * examples/ adds local verification harnesses (check_qq_db, try_backup_db,
+       count_qq_msgs, make_fake_db) under the testing feature.
+   - The upstream URL, version and MIT license are also stated in the
+     repository README.
+
+All other files in this repository (plugin glue, scripts, documentation) are
+MIT licensed, Copyright (c) 2026 TXH0731.

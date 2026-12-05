@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Anytype 知识库连接",
+    "description": "通过本地 Anytype API 接入加密知识库，让代理检索空间、对象、属性与类型。",
+    "detail": "docs/DETAIL.md"
+  }
+}

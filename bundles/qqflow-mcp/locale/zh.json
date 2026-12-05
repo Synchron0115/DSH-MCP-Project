@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "QQ 聊天记录连接",
+    "description": "通过本地 qqflow-server 以只读方式接入 QQ NT 聊天记录：会话、消息、联系人、群成员与关键词检索。",
+    "detail": "docs/DETAIL.md"
+  }
+}
